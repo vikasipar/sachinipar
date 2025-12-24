@@ -28,7 +28,7 @@ export default function Projects() {
       ],
       tools: ["Arduino", "L298N", "PID", "Python"],
       image:
-        "https://res.cloudinary.com/dwvgozbnd/image/upload/v1765735377/line_uol2v5.png",
+        "https://res.cloudinary.com/dwvgozbnd/image/upload/v1765874545/line_uol2v5.jpg",
     },
     {
       title: "Autonomous maze solver bot",
@@ -96,7 +96,7 @@ export default function Projects() {
   return (
     <section
       id="work"
-      className="min-h-screen w-full flex flex-col gap-7 relative px-10"
+      className="min-h-screen w-full flex flex-col gap-7 relative px-6 md:px-10"
     >
       <SectionTitle title="Selected work" />
       <div className="flex flex-col gap-14 md:gap-36 leading-[3.6rem] tracking-normal md:mt-20">

@@ -33,7 +33,7 @@ export default function Certifications() {
   ];
 
   return (
-    <section className="h-fit md:min-h-screen w-full flex flex-col gap-7 relative px-10">
+    <section className="h-fit md:min-h-screen w-full flex flex-col gap-7 relative px-6 md:px-10">
       <SectionTitle title="Skill certifications" />
       <div className="grid grid-cols-1 md:grid-cols-2">
         <div className="order-2 md:order-1 mt-4 md:mt-0">
@@ -70,7 +70,7 @@ export default function Certifications() {
             </div>
           </div>
         </div>
-        <div className="order-1 md:order-2 w-full flex flex-col gap-4 md:gap-20">
+        <div className="order-1 md:order-2 w-full flex flex-col gap-0 md:gap-20">
           {certifications.map((cert, i) => (
             <div key={i} className="md:h-fit my-6">
               <div className="flex flex-col items-start gap-2">

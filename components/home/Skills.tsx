@@ -42,7 +42,7 @@ export default function Skills() {
     },
   ];
   return (
-    <section className="min-h-fit w-full flex flex-col gap-7 px-10">
+    <section className="min-h-fit w-full flex flex-col gap-7 px-6 md:px-10">
       <SectionTitle title="Tech stack" />
       <div className="text-sm md:text-2xl flex flex-col gap-2 md:gap-7">
         {skills.map((item) => (

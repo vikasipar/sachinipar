@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="h-fit md:min-h-[90vh] w-full flex flex-col  gap-7 bg-zinc-50 p-10 pb-4 relative"
+      className="h-fit md:min-h-[90vh] w-full flex flex-col  gap-7 bg-zinc-50 p-6 md:p-10 pb-4 relative"
     >
       <SectionTitle title="Get in touch" />
       <div className="tracking-normal flex flex-col gap-8 md:gap-10 items-start md:w-[80%] mx-auto my-auto">

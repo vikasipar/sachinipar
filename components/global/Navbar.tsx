@@ -1,5 +1,5 @@
 "use client";
-import { TextAlignJustify } from "lucide-react";
+import { TextAlignJustify, X } from "lucide-react";
 import Logo from "../atoms/Logo";
 import { useState } from "react";
 import Link from "next/link";
@@ -59,8 +59,8 @@ export default function Navbar() {
         });
       }
 
-      setOpen(false);
     }
+    setOpen(false);
   };
 
   return (
@@ -89,10 +89,17 @@ export default function Navbar() {
         </nav>
 
         {/* Mobile toggle */}
-        <TextAlignJustify
-          onClick={() => setOpen(!open)}
-          className="md:hidden cursor-pointer z-50"
-        />
+        {!open ? (
+          <TextAlignJustify
+            onClick={() => setOpen(true)}
+            className="md:hidden cursor-pointer z-50"
+          />
+        ) : (
+          <X
+            onClick={() => setOpen(false)}
+            className="md:hidden cursor-pointer z-50"
+          />
+        )}
       </div>
 
       {/* Mobile menu */}

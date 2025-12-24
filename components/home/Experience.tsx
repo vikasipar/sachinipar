@@ -6,7 +6,7 @@ import ArrowedPart from "../atoms/ArrowedPart";
 
 export default function Experience() {
   return (
-    <section className="min-h-screen w-full flex flex-col gap-7 relative px-10">
+    <section className="min-h-screen w-full flex flex-col gap-7 relative px-6 md:px-10">
       <SectionTitle title="Work experience" />
       <Image
         className="dark:invert md:w-2/5 hidden md:inline-flex md:absolute md:right-14 md:top-20"

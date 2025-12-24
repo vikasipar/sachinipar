@@ -18,7 +18,7 @@ export default function Signature() {
           </span>
 
           <Link
-            href="https://x.com/vikas_ipar"
+            href="https://www.linkedin.com/in/vikas-ipar/"
             target="_blank"
             className="
           relative after:absolute after:left-0 after:-bottom-0.5

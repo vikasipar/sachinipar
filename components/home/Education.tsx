@@ -30,7 +30,7 @@ export default function Education() {
   ];
 
   return (
-    <section className="md:min-h-fit w-full flex flex-col gap-7 px-10">
+    <section className="md:min-h-fit w-full flex flex-col gap-7 px-6 md:px-10">
       <SectionTitle title="Academic excellence" />
       <div className="relative flex flex-col w-fit md:max-w-6xl mx-auto">
         <div className="absolute left-1/2 top-0 bottom-0 w-px bg-brand/70 -translate-x-1/2"></div>
